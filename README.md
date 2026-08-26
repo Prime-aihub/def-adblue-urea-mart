@@ -82,7 +82,7 @@ All 10 L and 20 L products use the same pricing structure regardless of vehicle 
 | Quantity | Price / IBC |
 |---|---:|
 | 1 | ₹40,000 |
-| 2+ | ₹60,000 |
+| 2+ | ₹30,000 |
 
 Prices automatically update when the customer changes the quantity.
 

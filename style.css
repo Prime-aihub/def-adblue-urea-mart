@@ -3581,3 +3581,83 @@ footer .container {
 
   object-fit: contain !important;
 }
+
+/* =========================================================
+   SMALL PRICING NOTE
+========================================================= */
+
+.pricing-note {
+  display: flex;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 6px 12px;
+
+  margin-top: 10px;
+
+  font-size: 11px;
+
+  line-height: 1.4;
+
+  color: #50666d;
+
+  font-weight: 700;
+}
+
+
+.pricing-note strong {
+  color: var(--ink);
+
+  font-size: 12px;
+
+  font-weight: 950;
+
+  white-space: nowrap;
+}
+
+
+.pricing-note span {
+  white-space: nowrap;
+
+  padding-left: 10px;
+
+  border-left: 1px solid #d7e5e5;
+}
+
+
+.pricing-note span:first-of-type {
+  padding-left: 0;
+
+  border-left: 0;
+}
+
+
+/* Highlight prices */
+
+.pricing-note span {
+  color: #5d7076;
+}
+
+
+@media (max-width: 700px) {
+
+  .pricing-note {
+    gap: 5px 8px;
+
+    font-size: 10px;
+  }
+
+  .pricing-note strong {
+    width: 100%;
+
+    font-size: 11px;
+  }
+
+  .pricing-note span {
+    border-left: 0;
+
+    padding-left: 0;
+  }
+}
